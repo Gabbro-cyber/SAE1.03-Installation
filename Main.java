@@ -1,5 +1,5 @@
 public class Main{
     public static void main(String[] args){
-        System.out.println("Bonjour SAE 1.03")
+        System.out.println("Bonjour SAE 1.03");
     }
 }
